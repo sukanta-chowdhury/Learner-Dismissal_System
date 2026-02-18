@@ -60,12 +60,15 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-slate-50 font-sans text-slate-800">
+      {/* Demo update: header text customized by Sukanta */}
       {/* --- Top Navigation Bar (Global) --- */}
       <nav className="bg-slate-900 text-white p-4 shadow-lg sticky top-0 z-50">
         <div className="max-w-6xl mx-auto flex justify-between items-center">
           <div className="flex items-center gap-2">
             <ShieldCheck className="text-emerald-400" size={24} />
-            <h1 className="font-bold text-lg tracking-wide hidden sm:block">SafeDismiss <span className="text-emerald-400">Pro</span></h1>
+            <h1 className="font-bold text-lg tracking-wide hidden sm:block">
+              SafeDismiss <span className="text-emerald-400">Pro</span> Demo
+            </h1>
           </div>
           
           {/* View Switcher Controls */}
