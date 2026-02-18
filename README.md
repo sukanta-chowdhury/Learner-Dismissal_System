@@ -1,4 +1,4 @@
-# SafeDismiss Pro - Learner Dismissal System
+#  Learner Dismissal System
 
 A modern React application built with Vite for managing student dismissal processes in schools. This system provides three main views: Parent App, School Dashboard, and Reception Management.
 
